@@ -1,0 +1,1 @@
+<footer class="footer"><a class="brand" href="index.php"><span class="brand-icon">▣</span> IT Service</a><p>ระบบแจ้งซ่อมคอมพิวเตอร์ออนไลน์</p><small>© <?=date('Y')?> IT Service</small></footer><script src="<?=((strpos($_SERVER['SCRIPT_NAME']??'','/admin/')!==false)?'../':'')?>assets/app.js"></script></body></html>
